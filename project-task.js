@@ -39,6 +39,8 @@ const todos = [
   3. Return only the tasks that are not completed.
   */
   
+
+  console.log("\nIncomplete Tasks:\n" , todos.filter(toDo => toDo.completed === false)); 
   /*
   🔹 Task 2: Sort Tasks by Priority
   
@@ -48,6 +50,8 @@ const todos = [
   3. Sort tasks in ascending order of priority (1 = highest).
   */
 
+
+  console.log("\nTasks Sorted in Order of Priority:\n", todos.sort((a, b) => a.priority - b.priority)); // a-b is ascending. b-a is descending.
   /*
   🔹 Task 3: Combine Filters
   
@@ -57,6 +61,8 @@ const todos = [
   3. Use method chaining to perform both steps together.
   */
 
+
+    console.log("\nIncomplete Tasks Sorted in Order of Priority:\n", todos.filter(toDo => toDo.completed === false).sort((a, b) => a.priority - b.priority));
   /*
   🔹 Task 4: Mark All Tasks as Completed
   
@@ -66,6 +72,11 @@ const todos = [
   3. Change the `completed` property to `true` for every task.
   */
   
+  const todosComplete = todos.map(toDo => {
+    return {...toDo, completed: true};
+  });
+  console.log("\nAll Tasks Completed:\n",todosComplete);
+
   // ============================================
   // 🧪 Console Test Your Work
   // ============================================
